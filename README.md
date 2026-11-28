@@ -10,6 +10,21 @@ I'm an Information Science Engineering graduate passionate about data analytics 
 - **Power BI:** Data Modeling, DAX, Interactive Dashboards
 - **Tableau:** Data Visualization and Interactive Dashboards
 - **Power Query:** Data Cleaning and Transformation
+  
+## 🎓 Certifications & Internship
+
+### 1. Data Analyst Programme – Certificate of Excellence
+**ExcelR**
+- Successfully completed the Data Analyst Programme with Distinction.
+- Completion Date: June 2026
+- Certificate ID: 35686/EXCELR/27062026
+
+### 2. Data Analyst Internship Certificate
+**AiVariant**
+- Completed a Data Analyst internship project.
+- Internship Duration: March 2026 – September 2026
+- Certificate Date: September 2026
+- Certificate ID: AIV/26-26/Q3/09/19612
 
 📊 Featured Projects
 
